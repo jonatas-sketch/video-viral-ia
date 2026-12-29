@@ -1,0 +1,22 @@
+video-viral-ia
+
+Este repositório junta duas partes:
+
+1. Material original desta skill, scripts e exemplos: licença MIT (arquivo LICENSE).
+2. Motor de animação RickClips Style C++, da LABS (github.com/paullabs):
+   https://github.com/99phx/RickClips-Style
+   Continua sob a licença da LABS, copiada em vendor/rickclips-style-cpp/LICENSE
+   e em vendor/motor-16x9/LICENSE.
+
+A licença da LABS permite usar, modificar e compartilhar de graça, com crédito
+para github.com/paullabs. Não permite vender o material, inteiro ou em parte,
+como produto, curso, skill, plugin ou modelo. O aviso de licença precisa ficar
+nas cópias.
+
+A fonte Archivo Black usa a SIL Open Font License 1.1.
+
+O motor 16:9 em vendor/motor-16x9 é uma adaptação do motor da LABS para
+quadro horizontal 1920 x 1080. A licença da LABS continua valendo nele.
+
+Os 15 prompts do curso em prompts/15-prompts-labs.md também vêm da LABS,
+com crédito.
